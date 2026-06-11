@@ -1,0 +1,114 @@
+- [ ] <html lang="en">
+- [ ] <head>
+- [ ] <meta charset="UTF-8">
+- [ ] <meta name="viewport" content="width=device-width, initial-scale=1.0">
+- [ ] <title>LearnActWin</title>
+- [ ] <style>
+- [ ] *{
+- [ ] margin:0;
+- [ ] padding:0;
+- [ ] box-sizing:border-box;
+- [ ] font-family:Arial, sans-serif;
+- [ ] }
+- [ ] body{
+- [ ] background:#111;
+- [ ] color:white;
+- [ ] }
+- [ ] header{
+- [ ] background:#000;
+- [ ] padding:20px;
+- [ ] display:flex;
+- [ ] justify-content:space-between;
+- [ ] align-items:center;
+- [ ] }
+- [ ] .logo{
+- [ ] font-size:28px;
+- [ ] font-weight:bold;
+- [ ] color:gold;
+- [ ] }
+- [ ] nav a{
+- [ ] color:white;
+- [ ] text-decoration:none;
+- [ ] margin-left:20px;
+- [ ] }
+- [ ] .hero{
+- [ ] text-align:center;
+- [ ] padding:100px 20px;
+- [ ] background:linear-gradient(to right,#000,#222);
+- [ ] }
+- [ ] .hero h1{
+- [ ] font-size:50px;
+- [ ] color:gold;
+- [ ] }
+- [ ] .hero p{
+- [ ] margin-top:20px;
+- [ ] font-size:20px;
+- [ ] }
+- [ ] .btn{
+- [ ] display:inline-block;
+- [ ] margin-top:30px;
+- [ ] padding:12px 25px;
+- [ ] background:gold;
+- [ ] color:black;
+- [ ] text-decoration:none;
+- [ ] font-weight:bold;
+- [ ] border-radius:8px;
+- [ ] }
+- [ ] .section{
+- [ ] padding:60px 20px;
+- [ ] text-align:center;
+- [ ] }
+- [ ] .card{
+- [ ] background:#222;
+- [ ] padding:30px;
+- [ ] border-radius:12px;
+- [ ] max-width:800px;
+- [ ] margin:auto;
+- [ ] }
+- [ ] footer{
+- [ ] background:#000;
+- [ ] text-align:center;
+- [ ] padding:20px;
+- [ ] margin-top:40px;
+- [ ] }
+- [ ] </style>
+- [ ] </head>
+- [ ] <body>
+- [ ] <header>
+- [ ] <div class="logo">LearnActWin</div>
+- [ ] <nav>
+- [ ] <a href="#">Home</a>
+- [ ] <a href="#">About</a>
+- [ ] <a href="#">Novel</a>
+- [ ] <a href="#">Contact</a>
+- [ ] </nav>
+- [ ] </header>
+- [ ] <section class="hero">
+- [ ] <h1>LearnActWin</h1>
+- [ ] <p>Turn Knowledge Into Action.</p>
+- [ ] <a href="#" class="btn">Read The Novel</a>
+- [ ] </section>
+- [ ] <section class="section">
+- [ ] <div class="card">
+- [ ] <h2>About The Novel</h2>
+- [ ] <p>
+- [ ] Welcome to LearnActWin — inspired by the motivational novel
+- [ ] <b>“Put What You Have Learnt Into Action.”</b>
+- [ ] This platform encourages young people to transform learning into real success through discipline, purpose, and action.
+- [ ] </p>
+- [ ] </div>
+- [ ] </section>
+- [ ] <section class="section">
+- [ ] <div class="card">
+- [ ] <h2>About The Author</h2>
+- [ ] <p>
+- [ ] Written by <b>Destiny Ndubuisi</b> — passionate about motivation,
+- [ ] growth, and helping people unlock their potential.
+- [ ] </p>
+- [ ] </div>
+- [ ] </section>
+- [ ] <footer>
+- [ ] © 2026 LearnActWin | All Rights Reserved
+- [ ] </footer>
+- [ ] </body>
+- [ ] </html>
